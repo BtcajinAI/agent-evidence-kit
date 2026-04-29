@@ -1,0 +1,25 @@
+{
+  "name": "agent-evidence-kit",
+  "version": "0.1.0",
+  "description": "Turn AI agent work sessions into redacted, auditable project evidence reports.",
+  "type": "module",
+  "bin": {
+    "agent-evidence": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "report": "node src/cli.js report"
+  },
+  "keywords": [
+    "ai-agent",
+    "developer-tools",
+    "evidence",
+    "workflow",
+    "redaction"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

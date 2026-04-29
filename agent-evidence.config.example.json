@@ -1,0 +1,27 @@
+{
+  "projectName": "Agent Evidence Kit",
+  "summary": "A local CLI that converts AI agent development sessions into redacted, auditable Markdown evidence reports.",
+  "corePain": "AI-assisted work often leaves useful proof scattered across terminal logs, pull requests, screenshots, and local notes. This project turns that trail into a structured report that can be reviewed safely.",
+  "workflow": [
+    "Describe the task and expected outcome.",
+    "Let the AI agent inspect the repository and propose a plan.",
+    "Record implementation steps, tools, models, artifacts, and measurable impact.",
+    "Generate a redacted report for review, applications, or internal retrospectives."
+  ],
+  "tools": [
+    "Codex",
+    "Claude Code",
+    "Cursor"
+  ],
+  "models": [
+    "GPT series",
+    "Claude series"
+  ],
+  "proofLinks": [
+    "https://github.com/your-name/agent-evidence-kit"
+  ],
+  "redaction": {
+    "redactEmails": false,
+    "extraPatterns": []
+  }
+}
